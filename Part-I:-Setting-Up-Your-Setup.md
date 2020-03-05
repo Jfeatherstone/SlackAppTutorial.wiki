@@ -16,7 +16,7 @@ A few of the reasons that I use Heroku are:
 If you decide to use another Platform as a Service company or decide to host your own server, most of this tutorial will still apply, but there may be some important differences. Be sure to do your research on whatever you decide to do.
 
 ## Make a Heroku Account
-Now that I've introduced Heroku, lets make an account! Go to the following link and fill out the fields you are ask to fill out. A free account will work just fine for our purposes, so don't feel the need to upgrade.
+Now that I've introduced Heroku, lets make an account! Go to the following link and fill out the fields you are asked to fill out. A free account will work just fine for our purposes, so don't feel the need to upgrade.
 - [Heroku Signup](https://signup.heroku.com/python)
 
 Once you sign up, you should be redirected to your project dashboard, which should be empty:
