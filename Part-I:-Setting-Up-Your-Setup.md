@@ -30,6 +30,9 @@ Let's create our project by clicking on the "Create new app" button:
 
 Name it whatever you would like (if you don't name it, a randomly generated name will be assigned, which may sound cool, but it makes it hard to organize when you have multiple projects).
 
+## Setting up a Python Environment
+We will be using python to create our server for the rest of this tutorial, so we first should make sure that we can run python to test our code, and we'll get to setting up our workflow right after. The process of writing python code requires, at bare minimum, just a text editor, though ideally we want a few more features to help us. I am not going to 
+
 ## Resources
 - [Heroku Website](https://devcenter.heroku.com/)
 
