@@ -28,7 +28,7 @@ Let's create our project by clicking on the "Create new app" button:
 
 ![](https://i.imgur.com/haXBUgF.png)
 
-Name it whatever you would like (if you don't name it, a randomly generated name will be assigned, which may sound cool but it makes it hard to organize when you have multiple projects).
+Name it whatever you would like (if you don't name it, a randomly generated name will be assigned, which may sound cool, but it makes it hard to organize when you have multiple projects).
 
 ## Resources
 - [Heroku Website](https://devcenter.heroku.com/)
