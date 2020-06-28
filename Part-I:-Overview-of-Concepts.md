@@ -31,3 +31,28 @@ There are tons of programming languages that could do what we need, since it is 
 - It has very simple syntax: this is like the grammar of a (verbal) language being simple. We don't have to worry so much about whether we should be saying 'who' vs. 'whom' and can instead focus on what we want to talk about.
 - It works nicely with servers: I have written the later parts of this guide for two different server hosting platforms, both of which work very nicely with Python. This means we spend less time setting up our environment and can get right into the details!
 - It's popular: if you're learning programming these days, you have very likely interacted with Python in one way or another. It is one of the fastest growing languages in terms of popularity, and therefore more people are likely to know it.
+
+So what does Python actually look like? Let's look at some basic examples:
+
+- Add two numbers together, and print out what the sum is
+```
+a = 1
+b = 3
+print(a + b)
+```
+- Check if the value of a variable is equal to another variable
+```
+a = 3
+b = 5
+if a == b:
+    print('a equals b')
+```
+- Count up to 10
+```
+for i in range(10):
+    print(i)
+```
+
+As you can see, the code is pretty verbose about what is going on, even if there are a few things you have to know (using `==`, indenting things, where to put parenthesis, etc.).  That being said, I'll always explain exactly what's going on in the code both, but to do so, there one very important programming concept to introduce: commenting. Just like when writing a paper, we might want to make comments about certain parts that we don't want to actually show up in the final draft. Programming does this through commenting, which means we are putting something in our code that doesn't actually get run by the computer. These comments are indicated by a `#` before the text, which tells the computer to ignore this part. I will always comment my code so each step is as explicit as possible, so keep an eye out for that.
+
+You may not be an expert in any of these topics, but you're more than likely ready to dive into the rest of the tutorial! [Next up, we'll be talking about Slack apps in more detail, and how to actually create (an empty) one for your workspace.](asd)
